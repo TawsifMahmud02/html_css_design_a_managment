@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Management — Home</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Design A Management</a>
+      <nav class="main-nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="employee.html">Employee</a>
+        <a href="attendance.html">Attendance</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>সহজ ও সুন্দর ম্যানেজমেন্ট ড্যাশবোর্ড</h1>
+          <p>কর্মকর্তা তালিকা দেখুন, হাজিরা রেকর্ড পর্যবেক্ষণ করুন, এবং দ্রুত সারাংশ পেয়ে যান। এটা কেবলই ফ্রন্ট-এন্ড ডেমো — বাকিটা আপনি প্রয়োজন অনুযায়ী বাড়াতে পারবেন।</p>
+          <p><a class="btn" href="employee.html">কর্মকর্তা দেখুন</a> <a class="btn ghost" href="attendance.html">হাজিরা দেখুন</a></p>
+        </div>
+        <div class="hero-stats">
+          <div class="card">
+            <div class="card-title">কর্মকর্তা</div>
+            <div class="card-value">42</div>
+          </div>
+          <div class="card">
+            <div class="card-title">আজকের হাজিরা</div>
+            <div class="card-value">38</div>
+          </div>
+          <div class="card">
+            <div class="card-title">ছুটি</div>
+            <div class="card-value">4</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features container">
+      <h2>কী সুবিধা আছে</h2>
+      <div class="features-grid">
+        <div class="feature">
+          <h3>সহজ ব্যবহার</h3>
+          <p>সোজা নেভিগেশন ও পরিষ্কার UI দিয়ে দ্রুত কাজ করা যায়।</p>
+        </div>
+        <div class="feature">
+          <h3>রেস্পন্সিভ ডিজাইন</h3>
+          <p>মোবাইল ও ডেস্কটপ উভয়ে সুন্দরভাবে কাজ করে।</p>
+        </div>
+        <div class="feature">
+          <h3>পরিবর্তনযোগ্য</h3>
+          <p>প্রজেক্টের প্রয়োজন অনুযায়ী সহজে কাস্টমাইজ করা যাবে।</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> DesignMgmt — সকল অধিকার সংরক্ষিত</p>
+      <p class="small">এই সাইটটি শুধুমাত্র ডেমো উদ্দেশ্যে তৈরি।</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

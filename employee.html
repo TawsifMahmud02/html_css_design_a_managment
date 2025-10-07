@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Employees — DesignMgmt</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Design<span>Mgmt</span></a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="employee.html" class="active">Employee</a>
+        <a href="attendance.html">Attendance</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>কর্মকর্তা তালিকা</h1>
+    <p class="lead">নিচে একটি সরল কর্মকর্তা টেবিল দেওয়া হলো — নাম, পদবী, বিভাগ এবং যোগাযোগ।</p>
+
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>নাম</th>
+            <th>পদবী</th>
+            <th>বিভাগ</th>
+            <th>ইমেইল</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>মাহমুদ হাসান</td>
+            <td>ম্যানেজার</td>
+            <td>প্রকল্প</td>
+            <td>mahmud@example.com</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>সাবিনা নাসরিন</td>
+            <td>সোশ্যাল মিডিয়া কোঅর্ডিনেটর</td>
+            <td>মার্কেটিং</td>
+            <td>sabina@example.com</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>রহিম উদ্দিন</td>
+            <td>ডেভেলপার</td>
+            <td>আইটি</td>
+            <td>rahim@example.com</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <section class="add-card">
+      <h2>কর্মকর্তা যোগ / সম্পাদনা</h2>
+      <form class="simple-form">
+        <div class="form-row">
+          <input type="text" placeholder="নাম" required>
+          <input type="text" placeholder="পদবী" required>
+        </div>
+        <div class="form-row">
+          <input type="text" placeholder="বিভাগ">
+          <input type="email" placeholder="ইমেইল">
+        </div>
+        <div class="form-row actions">
+          <button class="btn" type="submit">সেভ করুন</button>
+          <button class="btn ghost" type="reset">রিসেট</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year2"></span> DesignMgmt</p>
+    </div>
+  </footer>
+  <script>document.getElementById('year2').textContent = new Date().getFullYear();</script>
+</body>
+</html>

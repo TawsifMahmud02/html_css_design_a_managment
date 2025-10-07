@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Attendance — DesignMgmt</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Design<span>Mgmt</span></a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="employee.html">Employee</a>
+        <a href="attendance.html" class="active">Attendance</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>হাজিরা রেকর্ড</h1>
+    <p class="lead">আজকের হাজিরা সারসংক্ষেপ নিচে দেখুন।</p>
+
+    <div class="attendance-controls">
+      <label>তারিখ: <input type="date" value=""></label>
+      <button class="btn">লোড করুন</button>
+    </div>
+
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>নাম</th>
+            <th>ভাও</th>
+            <th>চেক-ইন</th>
+            <th>চেক-আউট</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>মাহমুদ হাসান</td>
+            <td>হাজিরা</td>
+            <td>09:05</td>
+            <td>17:30</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>সাবিনা নাসরিন</td>
+            <td>হাজিরা</td>
+            <td>08:55</td>
+            <td>17:10</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>রহিম উদ্দিন</td>
+            <td>অনুপস্থিত</td>
+            <td>-</td>
+            <td>-</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year3"></span> DesignMgmt</p>
+    </div>
+  </footer>
+  <script>document.getElementById('year3').textContent = new Date().getFullYear();</script>
+</body>
+</html>
